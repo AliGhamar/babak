@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="RoomData" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/room_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/spawn_entry.gd" id="2"]
+[ext_resource type="Resource" path="res://resources/enemies/auditor_form_7b.tres" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/actors/auditor_boss.tscn" id="4"]
+
+[sub_resource type="Resource" id="spawn_auditor"]
+script = ExtResource("2")
+stats = ExtResource("3")
+count = 1
+scene = ExtResource("4")
+
+[resource]
+script = ExtResource("1")
+display_name = "Boss Antechamber - Form 7-B"
+room_size = Vector2(640, 360)
+spawns = [SubResource("spawn_auditor")]
+reward_table = null
+tutorial_text = "THE AUDITOR OF FORM 7-B denies this page. Survive the paperwork; reenact the story anyway."

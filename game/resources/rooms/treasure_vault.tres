@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="RoomData" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/room_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/reward_table.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/resources/reward_entry.gd" id="3"]
+
+[sub_resource type="Resource" id="reward_verse"]
+script = ExtResource("3")
+type = "verse"
+weight = 100.0
+min_amount = 1
+max_amount = 1
+
+[sub_resource type="Resource" id="reward_table"]
+script = ExtResource("2")
+entries = [SubResource("reward_verse")]
+
+[resource]
+script = ExtResource("1")
+display_name = "Treasure Vault"
+room_size = Vector2(360, 240)
+spawns = []
+reward_table = SubResource("reward_table")
+tutorial_text = "A VERSE survives in this vault. Restoring it is theft, technically."

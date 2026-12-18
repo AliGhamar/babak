@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="FloorData" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/floor_data.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/rooms/quiet_vestibule.tres" id="2"]
+[ext_resource type="Resource" path="res://resources/rooms/div_ambush.tres" id="3"]
+[ext_resource type="Resource" path="res://resources/rooms/treasure_vault.tres" id="4"]
+[ext_resource type="Resource" path="res://resources/rooms/boss_auditor_antechamber.tres" id="5"]
+[ext_resource type="Resource" path="res://resources/floors/zahhaks_kitchens.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+display_name = "The Cracked Manuscript"
+min_normal_rooms = 3
+max_normal_rooms = 5
+start_room = ExtResource("2")
+normal_rooms = [ExtResource("3")]
+treasure_room = ExtResource("4")
+boss_room = ExtResource("5")
+next_floor_options = [ExtResource("6")]
+unlocks = Array[String](["rostams_mace", "kavehs_apron_scrap"])
+unlock_ability = "dash"

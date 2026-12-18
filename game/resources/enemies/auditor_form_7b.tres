@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="BossStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/boss_stats.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/enemies/bureaucratic_imp.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+display_name = "The Auditor of Form 7-B"
+max_health = 24.0
+speed = 40.0
+touch_damage = 0.5
+aggro_range = 1000.0
+score_value = 250
+paperwork_wave_interval = 2.2
+paperwork_per_wave = 5
+paperwork_speed = 130.0
+paperwork_damage = 0.5
+paperwork_spread_degrees = 70.0
+paperwork_range = 460.0
+phase_thresholds = Array[float]([0.66, 0.33])
+interval_scale_per_phase = 0.8
+paperwork_bonus_per_phase = 1
+summon_interval = 7.0
+intern_stats = ExtResource("2")
+interns_per_summon = 1
+max_live_interns = 3
+intro_text = "FORM 7-B - PETITION TO RESTORE A PAGE. STATUS: DENIED. Unauthorized content: grief, mercy, family drama. Please stop feeling things immediately."

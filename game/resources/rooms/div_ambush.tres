@@ -1,0 +1,58 @@
+[gd_resource type="Resource" script_class="RoomData" load_steps=14 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/room_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/spawn_entry.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/resources/reward_table.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/resources/reward_entry.gd" id="4"]
+[ext_resource type="Resource" path="res://resources/enemies/div.tres" id="5"]
+[ext_resource type="Resource" path="res://resources/enemies/bureaucratic_imp.tres" id="6"]
+
+[sub_resource type="Resource" id="spawn_div"]
+script = ExtResource("2")
+stats = ExtResource("5")
+count = 2
+
+[sub_resource type="Resource" id="spawn_imp"]
+script = ExtResource("2")
+stats = ExtResource("6")
+count = 1
+
+[sub_resource type="Resource" id="reward_coin"]
+script = ExtResource("4")
+type = "coin"
+weight = 60.0
+min_amount = 2
+max_amount = 4
+
+[sub_resource type="Resource" id="reward_seed"]
+script = ExtResource("4")
+type = "seed"
+weight = 25.0
+min_amount = 1
+max_amount = 2
+
+[sub_resource type="Resource" id="reward_verse"]
+script = ExtResource("4")
+type = "verse"
+weight = 10.0
+min_amount = 1
+max_amount = 1
+
+[sub_resource type="Resource" id="reward_footnote"]
+script = ExtResource("4")
+type = "footnote"
+weight = 5.0
+min_amount = 1
+max_amount = 1
+
+[sub_resource type="Resource" id="reward_table"]
+script = ExtResource("3")
+entries = [SubResource("reward_coin"), SubResource("reward_seed"), SubResource("reward_verse"), SubResource("reward_footnote")]
+
+[resource]
+script = ExtResource("1")
+display_name = "Div Ambush"
+room_size = Vector2(480, 270)
+spawns = [SubResource("spawn_div"), SubResource("spawn_imp")]
+reward_table = SubResource("reward_table")
+tutorial_text = "SHIFT to DASH - even an auditor cannot stamp what keeps moving."

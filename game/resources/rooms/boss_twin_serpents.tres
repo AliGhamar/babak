@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="RoomData" load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/room_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/spawn_entry.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/resources/conveyor_belt_data.gd" id="3"]
+[ext_resource type="Resource" path="res://resources/enemies/hungry_serpent.tres" id="4"]
+[ext_resource type="Resource" path="res://resources/enemies/exempt_serpent.tres" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/actors/serpent_head.tscn" id="6"]
+
+[sub_resource type="Resource" id="spawn_hungry"]
+script = ExtResource("2")
+stats = ExtResource("4")
+count = 1
+scene = ExtResource("6")
+at = Vector2(230, 74)
+
+[sub_resource type="Resource" id="spawn_exempt"]
+script = ExtResource("2")
+stats = ExtResource("5")
+count = 1
+scene = ExtResource("6")
+at = Vector2(-180, -60)
+
+[sub_resource type="Resource" id="feed_belt"]
+script = ExtResource("3")
+position = Vector2(0, 110)
+size = Vector2(520, 40)
+direction = Vector2(1, 0)
+speed = 85.0
+
+[resource]
+script = ExtResource("1")
+display_name = "Feed Trough of the Twin Serpents"
+room_size = Vector2(640, 360)
+spawns = [SubResource("spawn_hungry"), SubResource("spawn_exempt")]
+reward_table = null
+conveyor_belts = [SubResource("feed_belt")]
+tutorial_text = "THE TWIN SERPENTS share one kitchen. One demands brain-bread; one has a dietary exemption. Manage the conveyor - deny, or deliver."
