@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Div"
+max_health = 3.0
+speed = 60.0
+touch_damage = 0.5
+aggro_range = 420.0
+score_value = 10
+weight = 1.2

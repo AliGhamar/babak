@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/actors/form_projectile.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="form_shape"]
+size = Vector2(12, 9)
+
+[node name="Form" type="Area2D"]
+collision_layer = 16
+collision_mask = 3
+script = ExtResource("1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("form_shape")
+
+[node name="Sprite" type="Polygon2D" parent="."]
+color = Color(0.929412, 0.878431, 0.741176, 1)
+polygon = PackedVector2Array(-6, -4.5, 6, -4.5, 6, 4.5, -6, 4.5)
+
+[node name="Stamp" type="Polygon2D" parent="."]
+color = Color(0.729412, 0.184314, 0.180392, 1)
+polygon = PackedVector2Array(-2, -1.5, 2, -1.5, 2, 1.5, -2, 1.5)

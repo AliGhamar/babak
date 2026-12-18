@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="SerpentStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/serpent_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "The Exempt Serpent"
+max_health = 14.0
+speed = 55.0
+touch_damage = 0.5
+aggro_range = 1000.0
+score_value = 150
+diet = 1
+mouth_radius = 40.0
+heal_per_loaf = 2.0
+fed_satisfy_seconds = 3.0
+loaf_request_interval = 2.8
+max_live_loaves = 4
+starve_enrage_seconds = 9.0
+enrage_speed_multiplier = 1.9
+spit_interval = 2.4
+ration_damage = 0.5
+ration_speed = 150.0
+allergy_damage = 3.0
+intro_text = "THE EXEMPT SERPENT filed Form RC-2 (Dietary Exemption, one whole serpent). Brain-bread is medically inadvisable. Delivering some anyway counts as serving the truth."

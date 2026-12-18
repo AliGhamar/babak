@@ -1,0 +1,26 @@
+# Godot
+.godot/
+*.import
+test_results.xml
+
+# Local tooling (Godot binary lives here in the dev sandbox)
+tools/
+
+# GUT is not part of the published snapshot: the addon embeds binary font
+# and icon assets (~11 MB). CI and RESTORE-GUT-ADDON.md restore the exact
+# same GUT 9.3.0 from upstream before running tests.
+game/addons/gut/
+
+# Sandbox / unrelated
+skills/
+node_modules/
+tool-results/
+.env
+upload/
+download/
+
+# OS
+.DS_Store
+
+# Sandbox secrets/leftovers
+.env

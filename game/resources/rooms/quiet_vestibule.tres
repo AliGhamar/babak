@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="RoomData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/room_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Quiet Vestibule"
+room_size = Vector2(480, 270)
+spawns = []
+reward_table = null
+tutorial_text = "MOVE - WASD. FIRE - ARROW KEYS (or SPACE). The page remembers what you reenact."
