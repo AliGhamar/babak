@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="BrainTaxStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/brain_tax_stats.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/enemies/bureaucratic_imp.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+display_name = "The Brain-Tax Collector"
+max_health = 26.0
+speed = 34.0
+touch_damage = 1.0
+aggro_range = 1000.0
+score_value = 300
+weight = 1.6
+levy_interval = 5.5
+assessment_channel = 1.3
+bills_per_bracket = 6
+bill_speed = 150.0
+bill_damage = 0.5
+bill_spread_degrees = 80.0
+bill_range = 430.0
+phase_thresholds = Array[float]([0.6, 0.3])
+extra_bills_per_bracket = 2
+extra_spread_per_bracket = 12.0
+audit_bracket = 2
+assessor_stats = ExtResource("2")
+assessors_per_assessment = 1
+max_live_assessors = 3
+intro_text = "BRAIN-TAX ASSESSMENT NOTICE. Your memories of Kaveh's rebellion are taxable events. Payment accepted in coins, courage, or brains. The apron on that banner is an unlicensed structure."

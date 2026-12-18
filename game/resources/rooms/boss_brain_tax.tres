@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="RoomData" load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/room_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/spawn_entry.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/resources/forge_anvil_data.gd" id="3"]
+[ext_resource type="Resource" path="res://resources/enemies/brain_tax_collector.tres" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/actors/brain_tax_collector.tscn" id="5"]
+
+[sub_resource type="Resource" id="spawn_collector"]
+script = ExtResource("2")
+stats = ExtResource("4")
+count = 1
+scene = ExtResource("5")
+at = Vector2(-150, -80)
+
+[sub_resource type="Resource" id="assessment_anvil"]
+script = ExtResource("3")
+position = Vector2(0, 0)
+
+[resource]
+script = ExtResource("1")
+display_name = "The Assessment Floor"
+room_size = Vector2(640, 360)
+spawns = [SubResource("spawn_collector")]
+reward_table = null
+forge_anvils = [SubResource("assessment_anvil")]
+tutorial_text = "THE BRAIN-TAX COLLECTOR assesses what your rebellion is worth. When the ledger rises he cannot move. The anvil burns taxman and taxpayer alike - make him stand where the sparks fall."

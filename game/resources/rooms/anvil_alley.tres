@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="RoomData" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/room_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/spawn_entry.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/resources/forge_anvil_data.gd" id="3"]
+[ext_resource type="Resource" path="res://resources/enemies/div.tres" id="4"]
+
+[sub_resource type="Resource" id="spawn_div"]
+script = ExtResource("2")
+stats = ExtResource("4")
+count = 2
+
+[sub_resource type="Resource" id="alley_anvil"]
+script = ExtResource("3")
+position = Vector2(0, -40)
+
+[resource]
+script = ExtResource("1")
+display_name = "Anvil Alley"
+room_size = Vector2(560, 330)
+spawns = [SubResource("spawn_div")]
+reward_table = null
+forge_anvils = [SubResource("alley_anvil")]
+tutorial_text = "The anvil strikes for everyone. Stand where the sparks fall - if you are not the one it is striking for."
